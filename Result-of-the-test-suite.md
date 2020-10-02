@@ -1,5 +1,3 @@
-## Result of the test suite
-
 * Test 1: null
 * Test 1 result: false
 * Test 2: 
