@@ -10,7 +10,7 @@ A variable length string is provided, which contains among other possible charac
 
 The code provided has a FormatValidator Class with a method called validateFormat, this method should return true if the string has the correct format and false otherwise. 
 
-**Set of strings test **
+**Set of strings test**
 
 * null,
 * "",
